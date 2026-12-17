@@ -1,3 +1,3 @@
-module go-life
+module github.com/devsome187/ap1-assignment1
 
 go 1.27.4
